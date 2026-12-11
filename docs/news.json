@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-10T18:52:52",
+  "generated_at": "2026-12-11T09:28:46",
   "source": "https://www.mainwelle.de/kategorie/nachrichten/regional-nachrichten/",
   "items": [
+    {
+      "title": "Einbrecher in Gefrees und Helmbrechts - Polizei sucht Zeugen",
+      "published": "2026-12-11T09:51:00",
+      "url": "https://www.mainwelle.de/einbrecher-in-gefrees-und-helmbrechts-polizei-sucht-zeugen-2598605/",
+      "teaser": "In Gefrees und Helmbrechts sind in den zurückliegenden Tagen Einbrecher unterwegs gewesen. Die Polizei bittet jetzt mögliche Zeugen, sich zu melden. Am Donnerstagnachmittag (10.12.) haben Unbekannte – irgendwann zwischen 16 Uhr und 18.15 Uhr – versucht, über den Keller in ein Haus in der Heinrich-Lübke-Straße einzubrechen."
+    },
+    {
+      "title": "Auch dieses Jahr Böllerverbot in Bayreuths Innenstadt",
+      "published": "2026-12-11T08:22:00",
+      "url": "https://www.mainwelle.de/auch-dieses-jahr-boellerverbot-in-bayreuths-innenstadt-2598455/",
+      "teaser": "Keine Böller, keine Raketen. Auch zum Jahreswechsel 2026/2027 soll es in weiten Teilen der Bayreuther Innenstadt kein Feuerwerk geben. Darauf hat das Rathaus jetzt hingewiesen. Das betrifft unter anderem die Opernstraße, die Friedrichstraße, das Gassenviertel und den Hofgarten."
+    },
+    {
+      "title": "Stadtmission mit Sozialpreis ausgezeichnet",
+      "published": "2026-12-11T07:52:00",
+      "url": "https://www.mainwelle.de/stadtmission-mit-sozialpreis-ausgezeichnet-2598326/",
+      "teaser": "Der Sozialpreis der Stadt Bayreuth geht in diesem Jahr an die LKG Stadtmission Bayreuth. Oberbürgermeister Anmdreas Zippel bei der Preisverleihung an das Team der Stadtmission und dessen Leiter Volker Sommerfeldt im Rathaus am Donnerstadt (10.12.):"
+    },
+    {
+      "title": "Auto landet im Teich – Fahrerin bleibt unverletzt",
+      "published": "2026-12-11T07:27:00",
+      "url": "https://www.mainwelle.de/auto-landet-im-teich-fahrerin-bleibt-unverletzt-2598311/",
+      "teaser": "Glück im Unglück hat am Donnerstagnachmittag (10.12.) eine Autofahrerin bei Speichersdorf gehabt. Die Frau ist auf einem Feldweg in Richtung Frankenberg von der Fahrbahn abgekommen und mit ihrem Auto in einen Teich gerutscht."
+    },
+    {
+      "title": "Bayreuth steht wohl vor einem Wechsel an der Spitze des Finanzreferats",
+      "published": "2026-12-11T06:59:00",
+      "url": "https://www.mainwelle.de/bayreuth-steht-wohl-vor-einem-wechsel-an-der-spitze-des-finanzreferats-2598296/",
+      "teaser": "Bekommt die Stadt Bayreuth bald einen neuen Finanzreferenten? Michael Rubenbauer steht offenbar vor einem Karrieresprung. Wie der Kurier berichtet, hat sich der Bayreuther Kämmerer in Heidelberg als Dezernent für Finanzen und Wirtschaft beworben."
+    },
+    {
+      "title": "Schlechter zustand der Wälder: Borkenkäfer-Kampf in Oberfranken geht weiter",
+      "published": "2026-12-11T05:49:00",
+      "url": "https://www.mainwelle.de/schlechter-zustand-der-waelder-borkenkaefer-kampf-in-oberfranken-geht-weiter-2598248/",
+      "teaser": "Alarmierende Nachrichten für Bayerns Wälder – auch Oberfranken ist stark betroffen. Mehr als jeder zweite Baum im Freistaat weist inzwischen deutliche Schäden auf. Das zeigt der neue Waldbericht. So schlecht war der Zustand noch nie seit Beginn der Aufzeichnungen 1983."
+    },
+    {
+      "title": "Positive Bilanz zum Ende des Jumelage-Jubiläumsjahrs",
+      "published": "2026-12-11T04:49:00",
+      "url": "https://www.mainwelle.de/positive-bilanz-zum-ende-des-jumelage-jubilaeumsjahrs-2598074/",
+      "teaser": "Die Städtepartnerschaft zwischen Bayreuth und Annecy: Eine Freundschaft, die nicht nur auf dem Papier besteht, sondern seit 60 Jahren die Herzen verbindet. So bringt es Steffen Arzberger auf den Punkt. Der Vorsitzende der Deutsch-Französischen Gesellschaft Bayreuth zieht zum Ende des Jubiläumsjahres eine positive Bilanz der Feierlichkeiten."
+    },
+    {
+      "title": "Befreiungsschlag für Medikamente per Klick Bayreuth",
+      "published": "2026-12-11T04:34:00",
+      "url": "https://www.mainwelle.de/befreiungsschlag-fuer-medikamente-per-klick-bayreuth-2598071/",
+      "teaser": "Befreiungsschlag für Medikamente per Klick Bayreuth. Das Team hat am Abend (10.12.) seinen zweiten Saisonsieg in der 2. Basketball-Bundesliga ProA eingefahren. Beim Tabellenvierten Wolmirstedt hat sich die Mannschaft von Trainer Nils Scheller verdient mit 72:66 durchgesetzt."
+    },
     {
       "title": "Weiterer Finanzbedarf für Bad Alexandersbad: hoher Kredit bewilligt",
       "published": "2026-12-10T17:45:00",
@@ -43,54 +91,6 @@
       "published": "2026-12-10T14:21:00",
       "url": "https://www.mainwelle.de/bayreuth-stimmt-bus-und-bahn-besser-aufeinander-ab-2596922/",
       "teaser": "Fünf Minuten können entscheidend sein – gerade dann, wenn es um den letzten Bus nach Hause geht. Zum europaweiten Fahrplanwechsel am Sonntag (13.12.) verschieben die Stadtwerke Bayreuth deshalb die letzten Abfahrtszeiten nach hinten, damit Bahnreisende bessere Anschlussmöglichkeiten haben."
-    },
-    {
-      "title": "Organspende: Emmi Zeulner äußert sich zur Widerspruchslösung",
-      "published": "2026-12-10T14:05:00",
-      "url": "https://www.mainwelle.de/organspende-emmi-zeulner-aeussert-sich-zur-widerspruchsloesung-2596916/",
-      "teaser": "Wer nicht ausdrücklich Nein sagt, kommt künftig automatisch als Organspender infrage. Der Bundestag hat gestern (09.12.) die sogenannte Widerspruchslösung beschlossen. Auch die oberfränkische CSU-Bundestagsabgeordnete Emmi Zeulner hat dafür gestimmt – obwohl sie sich in der Vergangenheit noch dagegen ausgesprochen hatte."
-    },
-    {
-      "title": "Vermisstenfahndung nach 51-jährigem Ebensfelder",
-      "published": "2026-12-10T13:38:00",
-      "url": "https://www.mainwelle.de/vermisstenfahndung-nach-51-jaehrigem-ebensfelder-2596877/",
-      "teaser": "Vermisstenfahndung nach 51-jährigem Ebensfelder. Am Mittwoch (09.12.) gegen 18 Uhr verließ Bernd Rost sein zu Hause in Ebensfeld. Seitdem fehlt von ihm jede Spur. Umfangreiche Fahndungsmaßnahmen auch mit Unterstützung von Hunden und einem Polizeihubschrauber führten nicht zum Auffinden."
-    },
-    {
-      "title": "Spitzennoten für Wirtschaftsstudiengänge in Region",
-      "published": "2026-12-10T12:12:00",
-      "url": "https://www.mainwelle.de/spitzennoten-fuer-wirtschaftsstudiengaenge-an-der-uni-bayreuth-2596592/",
-      "teaser": "Bestnoten von den eigenen Studierenden – darüber kann sich die Universität Bayreuth freuen. Im aktuellen bundesweiten Hochschulranking des Centrums für Hochschulentwicklung schneiden die wirtschaftswissenschaftlichen Masterstudiengänge der Uni besonders gut ab."
-    },
-    {
-      "title": "Millionenförderung für bezahlbaren Wohnraum in Bayreuth",
-      "published": "2026-12-10T10:28:00",
-      "url": "https://www.mainwelle.de/millionenfoerderung-fuer-bezahlbaren-wohnraum-in-bayreuth-2596334/",
-      "teaser": "Für mehr bezahlbaren Wohnraum stellt der Freistaat Bayern rund 6,3 Millionen Euro zur Verfügung. Wie der CSU-Landtagsabgeordnete Franc Dierl mitteilt, sollen mit dem Geld insgesamt 28 neue Wohnungen in der Rankestraße und in der Fichtestraße entstehen."
-    },
-    {
-      "title": "Winterglätte in Oberfranken: fast 170 Unfälle an einem Tag",
-      "published": "2026-12-10T10:23:00",
-      "url": "https://www.mainwelle.de/winterglaette-in-oberfranken-fast-170-unfaelle-an-einem-tag-2596325/",
-      "teaser": "Auch am zweiten Tag des Kälteeinbruchs hat die oberfränkische Polizei alle Hände voll zu tun gehabt. Fast 170 Unfälle haben die Beamten am Mittwoch (9.12.) registriert, rund 100 davon wegen winterlicher Straßenverhältnisse."
-    },
-    {
-      "title": "Tote aus Forchheim identifiziert",
-      "published": "2026-12-10T09:32:00",
-      "url": "https://www.mainwelle.de/tote-aus-forchheim-identifiziert-2596241/",
-      "teaser": "Die tote Frau, die am Dienstagabend (8.12.) in der Wiesent bei Forchheim gefunden wurde, ist inzwischen identifiziert. Dank eines Zeugenhinweises hat die Kripo Bamberg klären können, dass es sich um eine Seniorin aus Forchheim handelt."
-    },
-    {
-      "title": "Franken-Sachsen-Magistrale: IHK Oberfranken drückt aufs Tempo",
-      "published": "2026-12-10T08:51:00",
-      "url": "https://www.mainwelle.de/franken-sachsen-magistrale-ihk-oberfranken-drueckt-aufs-tempo-2596220/",
-      "teaser": "Die Elektrifizierung der Franken-Sachsen-Magistrale rückt möglicherweise einen Schritt näher. Der Haushaltsausschuss des Bundestags hat jedenfalls den Weg für neue Planungen freigemacht. Die IHK für Oberfranken Bayreuth fordert jetzt, die Bahn-Tochter DB InfraGO schnell mit den Planungen zu beauftragen."
-    },
-    {
-      "title": "Mutmaßlicher Angriff auf Arbeitskollegen in Wunsiedel – LKW-Fahrer in Lebensgefahr",
-      "published": "2026-12-10T08:28:00",
-      "url": "https://www.mainwelle.de/mutmasslicher-angriff-auf-arbeitskollegen-in-wunsiedel-lkw-fahrer-in-lebensgefahr-2596187/",
-      "teaser": "Trotz schwerster Verletzungen ist ein Lkw-Fahrer aus Wunsiedel noch auf der A93 unterwegs gewesen. Der 62-Jährige soll sich am Dienstag (8.12.) mit einem Arbeitskollegen gestritten haben, der ihn dabei mit einem harten Gegenstand geschlagen haben soll."
     }
   ]
 }
